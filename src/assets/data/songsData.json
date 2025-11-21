@@ -1,0 +1,157 @@
+{
+  "recommendedSongs": [
+    {
+      "id": "1",
+      "title": "Saiyann",
+      "artist": "Various Artists",
+      "image": "../images/img1.jpg",
+      "audioFile": "../music/Saiyann.mp3"
+    },
+    {
+      "id": "2",
+      "title": "Mera Yaar Sajan Tu",
+      "artist": "Various Artists",
+      "image": "../images/img2.jpg",
+      "audioFile": "../music/Mera yrr sajn tu.mp3"
+    },
+    {
+      "id": "3",
+      "title": "Tumse Mohabbat Haina",
+      "artist": "Various Artists",
+      "image": "../images/img3.jpg",
+      "audioFile": "../music/TumseMahabathana.m4a"
+    },
+    {
+      "id": "4",
+      "title": "Be Kamleya",
+      "artist": "Various Artists",
+      "image": "../images/img4.jpg",
+      "audioFile": "../music/BeKamleya.m4a"
+    },
+    {
+      "id": "5",
+      "title": "Dil Bekar Hai",
+      "artist": "Various Artists",
+      "image": "../images/img5.jpg",
+      "audioFile": "../music/Dil bekar ha.m4a"
+    }
+  ],
+  "bengaliSongs": [
+    {
+      "id": "6",
+      "title": "Amar Kotha Sune Haso Na To",
+      "artist": "Bengali Artist",
+      "image": "../images/img6.jpg",
+      "audioFile": "../music/amar kotha sune haso na to.m4a"
+    },
+    {
+      "id": "7",
+      "title": "Chute Giye Jno Hate Lagle",
+      "artist": "Bengali Artist",
+      "image": "../images/img7.jpg",
+      "audioFile": "../music/chute giye jno hate lagle .m4a"
+    },
+    {
+      "id": "8",
+      "title": "Joto Boli Naki Rati",
+      "artist": "Bengali Artist",
+      "image": "../images/img8.jpg",
+      "audioFile": "../music/joto boli naki rati.m4a"
+    },
+    {
+      "id": "9",
+      "title": "Moromi Amar",
+      "artist": "Bengali Artist",
+      "image": "../images/img10.jpg",
+      "audioFile": "../music/Moromi amar.mp3"
+    },
+    {
+      "id": "10",
+      "title": "Vebechi Mone Mone",
+      "artist": "Bengali Artist",
+      "image": "../images/img11.jpg",
+      "audioFile": "../music/vebechi mone mone.mp3"
+    }
+  ],
+  "hindiSongs": [
+    {
+      "id": "11",
+      "title": "Mene Tera Naam Dil Rakh Diya",
+      "artist": "Hindi Artist",
+      "image": "../images/img12.jpg",
+      "audioFile": "../music/mene Tera nam Dil rakh diya.mp3"
+    },
+    {
+      "id": "12",
+      "title": "Hey Tamanna Hamee",
+      "artist": "Hindi Artist",
+      "image": "../images/img13.jpg",
+      "audioFile": "../music/hey tamnna hamee.mp3"
+    },
+    {
+      "id": "13",
+      "title": "Jagi Hu Na Soyi Hu",
+      "artist": "Hindi Artist",
+      "image": "../images/img14.jpg",
+      "audioFile": "../music/jagi hu na soyi hu.mp3"
+    },
+    {
+      "id": "14",
+      "title": "Kal Mile",
+      "artist": "Hindi Artist",
+      "image": "../images/img15.jpg",
+      "audioFile": "../music/kal mile .mp3"
+    },
+    {
+      "id": "15",
+      "title": "Pehle Bhi Main",
+      "artist": "Hindi Artist",
+      "image": "../images/img16.jpg",
+      "audioFile": "../music/pehlebhima.mp3"
+    },
+    {
+      "id": "16",
+      "title": "Suna Suna",
+      "artist": "Hindi Artist",
+      "image": "../images/img18.jpg",
+      "audioFile": "../music/suna suna.m4a"
+    }
+  ],
+  "mixedSongs": [
+    {
+      "id": "17",
+      "title": "Baadaak K Piche Chole",
+      "artist": "Mixed Artist",
+      "image": "../images/img19.jpg",
+      "audioFile": "../music/Baadaak k piche chole.mp3"
+    },
+    {
+      "id": "18",
+      "title": "Phele Bhi Na Bengali Hindi",
+      "artist": "Mixed Artist",
+      "image": "../images/img20.jpg",
+      "audioFile": "../music/phele bhi na bengali hindi.mp3"
+    },
+    {
+      "id": "19",
+      "title": "Mor Giviro",
+      "artist": "Mixed Artist",
+      "image": "../images/img21.jpg",
+      "audioFile": "../music/mor giviro.mp3"
+    },
+    {
+      "id": "20",
+      "title": "Sajai Mege",
+      "artist": "Mixed Artist",
+      "image": "../images/img22.jpg",
+      "audioFile": "../music/sajai mege.mp3"
+    },
+    {
+      "id": "21",
+      "title": "Tere Hi Gali Mein Awara Saam Hai",
+      "artist": "Mixed Artist",
+      "image": "../images/img23.jpg",
+      "audioFile": "../music/terehi galiome awara saam ha.m4a"
+    }
+  ]
+}
